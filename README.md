@@ -1,4 +1,6 @@
-﻿# Gear Hide Wheel (Crimson Desert)
+> **Archived.** Development moved to a private monorepo on 2026-12-02. This repo is no longer updated.
+
+# Gear Hide Wheel (Crimson Desert)
 
 Hide or show each piece of gear right from the game's own gear wheel, separately for Kliff, Damiane and Oongka.
 No key combinations in play: open the gear wheel, highlight a piece, press one key.
